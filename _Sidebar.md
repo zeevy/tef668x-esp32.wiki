@@ -22,3 +22,22 @@
 *   [Display and Themes](Display-and-Themes)
 *   [Sleep and Auto Off](Sleep-and-Auto-Off)
 *   [Menu Guide](Menu-Guide)
+
+**Network**
+
+*   [Wi-Fi and Hotspot](Wi-Fi-and-Hotspot)
+*   [Web Page](Web-Page)
+*   [HTTP API](HTTP-API)
+
+**Help**
+
+*   [Recovery Screen](Recovery-Screen)
+*   [Troubleshooting](Troubleshooting)
+*   [FAQ](FAQ)
+*   [Glossary](Glossary)
+
+**Project**
+
+*   [Building from Source](Building-from-Source)
+*   [Contributing](Contributing)
+*   [Credits and Licence](Credits-and-Licence)
