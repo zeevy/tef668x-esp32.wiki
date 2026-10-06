@@ -21,6 +21,7 @@
 *   [Sound and Bandwidth](Sound-and-Bandwidth)
 *   [Display and Themes](Display-and-Themes)
 *   [Sleep and Auto Off](Sleep-and-Auto-Off)
+*   [Touch Screen](Touch-Screen)
 *   [Menu Guide](Menu-Guide)
 
 **Network**
