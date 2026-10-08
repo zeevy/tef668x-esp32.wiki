@@ -26,7 +26,7 @@ This is a ground up rewrite, not a fork. It takes its hardware knowledge and man
 *   [Station Log](Station-Log): writing down the stations you hear, and exporting the log.
 *   [RDS](RDS): the station data on the radio screen and the four RDS pages.
 *   [DX Mode](DX-Mode): the DX, Scope, Scanner and Catches pages for finding far away stations.
-*   [Band Scope](Band-Scope): the level of every channel of the FM band, with your presets and catches marked.
+*   [Band Scope](Band-Scope): the level of every channel of the band you are on, with your presets and catches marked.
 *   [Sound and Bandwidth](Sound-and-Bandwidth): filter width, volume, squelch, the volume AGC and the reception settings.
 *   [Display and Themes](Display-and-Themes): the themes, brightness and dimming, rotation and the battery mark.
 *   [Sleep and Auto Off](Sleep-and-Auto-Off): the sleep timer, and putting the radio to sleep.
