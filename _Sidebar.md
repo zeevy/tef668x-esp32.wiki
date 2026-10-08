@@ -29,6 +29,7 @@
 *   [Wi-Fi and Hotspot](Wi-Fi-and-Hotspot)
 *   [Web Page](Web-Page)
 *   [HTTP API](HTTP-API)
+*   [PC Tools](PC-Tools)
 
 **Help**
 
